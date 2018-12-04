@@ -1,4 +1,4 @@
 Welcome to the BitBotBackToTheFuture wiki!
 
 
-Parametros da KEY.TXT
+[Parâmetros da KEY.TXT](https://github.com/brunoicq/BitBotBackToTheFuture/wiki/Par%C3%A2metros-da-KEY.TXT)
