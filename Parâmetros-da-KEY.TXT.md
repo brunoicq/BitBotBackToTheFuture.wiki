@@ -1,11 +1,11 @@
-# Parâmetros da KEY.TXT
-
-
-"domain":"https://www.bitmex.com",
-Endereço da exchange ou da plataforma de testes
-* "domain":"https://www.bitmex.com",
+### "domain":"",
+Entre com o  **endereço da exchange** ou da **plataforma de testes**
+`"domain":"https://www.bitmex.com",` 
 ou
-* "domain":"https://testnet.bitmex.com",
+`"domain":"https://testnet.bitmex.com",`
+
+
+
 
 "key":"cc4A9kk-Ubra3BZen5Jl69bO",
 
