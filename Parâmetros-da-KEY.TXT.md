@@ -7,12 +7,14 @@ Entre com o  **endereço da exchange** ou da **plataforma de testes**
 ### "secret":"",
 Entre com a API da sua conta, para que o BOT consiga operar na sua conta. Acesse [aqui](aqui) para saber como gerar a sua API.
 As APIs da **Exchange** e da **Plataforma de Testes** são diferentes, NÃO bastando apenas alterar o _Domain_. Recomendamos guardar a sua **Key **e **Secret **em um local seguro e não passar para estranhos.
+
 `"key":"gg9B8tt-Zcol6CSjp9Pk66yX",` <-Key, é como se fosse um nome de usuário
 `"secret":"3FXema8007f105F3A4f3azTlPJVZn_Yr7_COMl3s4O1B4h-ps",` <-Secret, é como se fosse uma senha
 
 ### "webserverKey":"",
 ### "webserverSecret":"",
 Entre com a API da sua conta, para que o BOT consiga disponibilizar os resultados de sua conta em um servidor web. É NECESSÁRIO criar uma segunda API para utilizar esse recurso. Acesse [aqui](aqui) para saber como configurar um servidor Web e acompanhar o desempenho do seu BOT de qualquer lugar! Recomendamos guardar a sua **Key **e **Secret **em um local seguro e não passar para estranhos.
+
 `"webserverKey":"jp9Pk66yXgg9B8tt-Zcol6CS",`
 `"webserverSecret":"azTlPJVZn_Yr7_COMl3s4O1B4h-ps3FXema8007f105F3A4f3",`
 
