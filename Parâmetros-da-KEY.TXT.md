@@ -1,3 +1,8 @@
+Essa página foi desenvolvida através da metodologia XGH (eXtreme Go Horse).
+![http://sou.gohorseprocess.com.br](http://sou.gohorseprocess.com.br/wp-content/uploads/2017/05/horse21.png)
+Melhorias são bem vindas.
+
+
 ### "domain":"",
 Entre com o  **endereço da exchange** ou da **plataforma de testes**
 `"domain":"https://www.bitmex.com",` <-Endereço da Exchange
