@@ -1,7 +1,15 @@
 Essa página foi desenvolvida através da metodologia XGH (eXtreme Go Horse).
 ![http://sou.gohorseprocess.com.br](http://sou.gohorseprocess.com.br/wp-content/uploads/2017/05/horse21.png)
 
-Melhorias são bem vindas.
+Melhorias são bem vindas. Doações também!
+
+BTC
+
+NANO
+
+NBR
+
+XMR
 
 
 
@@ -46,18 +54,19 @@ Entre com a API da sua conta, para que o BOT consiga disponibilizar os resultado
 
 
 
-### "pair":"XBTUSD",
+### "pair":"",
 Esse parâmetro define a paridade de moedas que o BOT irá trabalhar. Por exemplo:
 
 `"pair":"XBTUSD",` <- XBT/USD, ou seja, Bitcoin x Dólar.
  
-`"pair":"ETHXBT",` <- ETH/XBT, ou seja, Ethereum x Bitcoin.
+`"pair":"ETHUSD",` <- ETH/USD, ou seja, Ethereum x Dólar.
 
 Se você quer entender porque a abreviação do Bitcoin em alguns lugares é **BTC** e em outros é **XBT**, clique [aqui](aqui)
 
 
 
 ### "contract":20,
+Número de contratos que o BOT irá operar.
 
 "profit":0.9,
 Esse parâmetro só é utilizado se o parâmetro `"operation"` estiver configurado como `"normal"`
