@@ -48,6 +48,7 @@ Entre com a API da sua conta, para que o BOT consiga disponibilizar os resultado
 
 ### "pair":"XBTUSD",
 Esse parâmetro define a paridade de moedas que o BOT irá trabalhar. Por exemplo:
+
 `"pair":"XBTUSD",` <- XBT/USD, ou seja, Bitcoin x Dólar.
  
 `"pair":"ETHXBT",` <- ETH/XBT, ou seja, Ethereum x Bitcoin.
