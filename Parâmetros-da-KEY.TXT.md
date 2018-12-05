@@ -46,7 +46,12 @@ Entre com a API da sua conta, para que o BOT consiga disponibilizar os resultado
 
 
 
-"pair":"XBTUSD",
+### "pair":"XBTUSD",
+Esse parâmetro define a paridade de moedas que o BOT irá trabalhar. Por exemplo:
+`"pair":"XBTUSD",` <- XBT/USD, ou seja, Bitcoin x Dólar. 
+`"pair":"ETHXBT",` <- ETH/XBT, ou seja, Ethereum x Bitcoin.
+
+Se você quer entender porque a abreviação do Bitcoin em alguns lugares é **BTC** e em outros é **XBT**, clique [aqui](aqui)
 
 "contract":20,
 
@@ -58,10 +63,14 @@ Esse parâmetro só é utilizado se o parâmetro `"operation"` estiver configura
 "limiteOrder":1,
 
 "stoploss":4,
+**StopLoss** irá te proteger de uma súbita queda no preço. Uma vez atingido o nível de perdas, o trade fecha-se automaticamente, como no caso de tirar proveito, mas neste caso, a perda é minimizada.
+
 "stepvalue":10,
 "stopgain":5,
 
 "operation":"scalper",
+
+
 "tendencyBook":"enable",
 
 "long":"enable",
