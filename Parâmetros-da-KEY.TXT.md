@@ -44,7 +44,6 @@ Entre com a API da sua conta, para que o BOT consiga disponibilizar os resultado
 
 
 ### "usedb":"",
-Enable/Disable
 ### "dbcon":"",
 ### "dbquery":"",
 Em implantação
@@ -61,11 +60,19 @@ Se você quer entender porque a abreviação do Bitcoin em alguns lugares é **B
 
 
 
-### "contract":20,
-Número de contratos que o BOT irá operar.
+### "contract":N,
+Número de contratos que o BOT irá operar. N representa um número inteiro de contratos. Exemplo:
 
-"profit":0.9,
-Esse parâmetro só é utilizado se o parâmetro `"operation"` estiver configurado como `"normal"`
+`"contract":20,`
+
+
+
+### "profit":N,
+
+Esse parâmetro só é utilizado se o parâmetro `"operation"` estiver configurado como `"normal"`. Em modo `"scalper"`, o profit é ignorado.
+`"profit":0.9,`
+
+
 
 "fee":0.075,
 
@@ -82,20 +89,27 @@ Esse parâmetro só é utilizado se o parâmetro `"operation"` estiver configura
 
 "tendencyBook":"enable",
 
-"long":"enable",
+### "long":"enable",
+Ativa contratos de Compra (Buy/Long). Caso não queira que o BOT opere compras, altere para _Disabled_.
 
-"short":"enable",
+### "short":"enable",
+Ativa contratos de Venda (Sell/Short). Caso não queira que o BOT opere vendas, altere para _Disabled_.
 
-"roe":"automatic",
+### "roe":"automatic",
+ROE - Return on Equity ou traduzindo, Retorno sobre o capital.
 
 "interval":14500,
+Intervalo que o BOT aguarda para fazer a leitura dos parâmetros.
 
 "intervalOrder":50000,
+Intervalo que o BOT aguarda para colocar ordens.
 
 "timeGraph":"1m",
+Tempo de intervalo do Candlestick que o BOT irá utilizar para fazer a análise dos dados.
+
 
 "intervalCancelOrder":200,
-
+Tempo de intervalo que o BOT terá para cancelar uma ordem. 
 
 "webserver":"enable",
 
