@@ -51,6 +51,7 @@ Entre com a API da sua conta, para que o BOT consiga disponibilizar os resultado
 "contract":20,
 
 "profit":0.9,
+Esse parâmetro só é utilizado se o parâmetro `"operation"` estiver configurado como `"normal"`
 
 "fee":0.075,
 
