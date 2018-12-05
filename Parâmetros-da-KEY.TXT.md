@@ -13,6 +13,8 @@ XMR
 
 
 
+
+
 ### "domain":"",
 Entre com o  **endereço da exchange** ou da **plataforma de testes**
 `"domain":"https://www.bitmex.com",` <-Endereço da Exchange
