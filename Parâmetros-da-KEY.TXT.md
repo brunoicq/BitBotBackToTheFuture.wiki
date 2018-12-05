@@ -4,15 +4,19 @@ Essa página foi desenvolvida através da metodologia XGH (eXtreme Go Horse).
 Melhorias são bem vindas. Doações também!
 
 **BTC**
+
 `13RzFBRxSKZ2FxBAwPyKPYEsuaxtBcsyp6`
 
 **NANO**
+
 `xrb_3kpa9hfr31e1h1yi973g9pr38chf8uc3aporo8u9d975qgi4w9pzxz5jmtcw`
 
 **NBR**
+
 `N946KZcHkZgRUADKu6cnnN2ArWCg37aCtMJgR38TK5aj1wPB435aNWraAfTKmLjfyZ8bNX17GJDh8Cw23rBCNCczGU12D4E`
 
 **XMR**
+
 `47AV5DWxDt1CDYxnBYecAoYppq3Uf2r5QT6HC6kx2V98Up6C1Kd28F5cN3nSjBzotGLGhv9goDscMV3Niq5nTHUXRDBdBEY`
 
 
