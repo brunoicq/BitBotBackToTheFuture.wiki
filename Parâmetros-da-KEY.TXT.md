@@ -28,6 +28,7 @@ Entre com a API da sua conta, para que o BOT consiga operar na sua conta. Acesse
 As APIs da **Exchange** e da **Plataforma de Testes** são diferentes, NÃO bastando apenas alterar o _Domain_.
 
 `"key":"gg9B8tt-Zcol6CSjp9Pk66yX",` <-Key, é como se fosse um nome de usuário
+
 `"secret":"3FXema8007f105F3A4f3azTlPJVZn_Yr7_COMl3s4O1B4h-ps",` <-Secret, é como se fosse uma senha
 
 
@@ -37,23 +38,16 @@ As APIs da **Exchange** e da **Plataforma de Testes** são diferentes, NÃO bast
 Entre com a API da sua conta, para que o BOT consiga disponibilizar os resultados de sua conta em um servidor web. É NECESSÁRIO criar uma segunda API para utilizar esse recurso. Acesse [aqui](aqui) para saber como configurar um servidor Web e acompanhar o desempenho do seu BOT de qualquer lugar!
 
 `"webserverKey":"jp9Pk66yXgg9B8tt-Zcol6CS",`
+
 `"webserverSecret":"azTlPJVZn_Yr7_COMl3s4O1B4h-ps3FXema8007f105F3A4f3",`
 
 
 
-"usedb":"disable",
-???
-
-
-
-"dbcon":"",
-???
-
-
-
-"dbquery":"",
-???
-
+### "usedb":"",
+Enable/Disable
+### "dbcon":"",
+### "dbquery":"",
+Em implantação
 
 
 ### "pair":"",
@@ -109,6 +103,11 @@ Esse parâmetro só é utilizado se o parâmetro `"operation"` estiver configura
 
 "webserverIntervalCapture":100000,
 
+
+"carolatr": "enable",
+
+"atrvalue": 6,
+ATR - Average true range - Indicador de volatilidade
 
 "indicatorsEntry":[
 
