@@ -31,7 +31,7 @@ Melhorias são bem vindas. Doações também!
 
 
 ### "domain":"",
-Entre com o  **endereço da exchange** ou da **plataforma de testes**
+**Domain** informará ao BOT onde ele irá operar. Entre com o  **endereço da exchange** ou da **plataforma de testes**
 `"domain":"https://www.bitmex.com",` <-Endereço da Exchange
 `"domain":"https://testnet.bitmex.com",` <-Plataforma de testes
 
@@ -39,8 +39,7 @@ Entre com o  **endereço da exchange** ou da **plataforma de testes**
 
 ### "key":"",
 ### "secret":"",
-Entre com a API da sua conta, para que o BOT consiga operar na sua conta. Acesse [aqui](aqui) para saber como gerar a sua API.
-As APIs da **Exchange** e da **Plataforma de Testes** são diferentes, NÃO bastando apenas alterar o _Domain_.
+**Key** e **Secret** são como **Usuário** e **Senha**. São eles que irão permitir que o BOT opere sua conta. Acesse [aqui](aqui) para saber como gerar a sua API. As APIs da **Exchange** e da **Plataforma de Testes** são diferentes, NÃO bastando apenas alterar o _Domain_.
 
 `"key":"gg9B8tt-Zcol6CSjp9Pk66yX",` <-Key, é como se fosse um nome de usuário
 
@@ -50,7 +49,7 @@ As APIs da **Exchange** e da **Plataforma de Testes** são diferentes, NÃO bast
 
 ### "webserverKey":"",
 ### "webserverSecret":"",
-Entre com a API da sua conta, para que o BOT consiga disponibilizar os resultados de sua conta em um servidor web. É NECESSÁRIO criar uma segunda API para utilizar esse recurso. Acesse [aqui](aqui) para saber como configurar um servidor Web e acompanhar o desempenho do seu BOT de qualquer lugar!
+**Key** e **Secret** são como **Usuário** e **Senha**. São eles que irão permitir que o BOT publique os resultados em um servidor Web. É NECESSÁRIO criar uma segunda API para utilizar esse recurso. Acesse [aqui](aqui) para saber como configurar um servidor Web e acompanhar o desempenho do seu BOT de qualquer lugar!
 
 `"webserverKey":"jp9Pk66yXgg9B8tt-Zcol6CS",`
 
@@ -65,7 +64,7 @@ Em implantação
 
 
 ### "pair":"",
-Esse parâmetro define a paridade de moedas que o BOT irá trabalhar. Por exemplo:
+**Pair** define a paridade de moedas que o BOT irá trabalhar. Por exemplo:
 
 `"pair":"XBTUSD",` <- XBT/USD, ou seja, Bitcoin x Dólar.
  
@@ -76,15 +75,19 @@ Se você quer entender porque a abreviação do Bitcoin em alguns lugares é **B
 
 
 ### "contract":N,
-Número de contratos que o BOT irá operar. N representa um número inteiro de contratos. Exemplo:
+**Contract** define o número de contratos que o BOT irá operar. N representa um número inteiro de contratos. Exemplos:
 
-`"contract":20,`
+`"contract":10,` <- O BOT irá operar apenas 10 contratos por vez.
+
+`"contract":200,` <- O BOT irá operar apenas 200 contratos por vez.
+
+`"contract":300000,` <- O BOT irá operar apenas 300.000 contratos por vez.
 
 
 
 ### "profit":N,
 
-Esse parâmetro só é utilizado se o parâmetro `"operation"` estiver configurado como `"normal"`. Em modo `"scalper"`, o profit é ignorado.
+**Profit** só é utilizado se o parâmetro **Operation** estiver configurado como **Normal**. Em modo **Scalper**, o **Profit** é ignorado.
 `"profit":0.9,`
 
 
@@ -93,8 +96,11 @@ Esse parâmetro só é utilizado se o parâmetro `"operation"` estiver configura
 
 "limiteOrder":1,
 
-"stoploss":4,
-**StopLoss** irá te proteger de uma súbita queda no preço. Uma vez atingido o nível de perdas, o trade fecha-se automaticamente, como no caso de tirar proveito, mas neste caso, a perda é minimizada.
+### "stoploss":N,
+**StopLoss** irá te proteger de uma súbita queda no preço. Uma vez atingido o nível de perdas, o trade fecha-se automaticamente, como no caso de tirar proveito, mas neste caso, a perda é minimizada. N representa um número decimal, que será a porcentagem em relação a abertura da ordem. Exemplo:
+
+`"stoploss":2.5,` <- StopLoss de 2,5%,
+
 
 "stepvalue":10,
 "stopgain":5,
