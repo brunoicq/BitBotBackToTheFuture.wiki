@@ -14,22 +14,23 @@ Melhorias são bem vindas. Doações também!
 
 
 ### "domain":"",
-**Domain** informará ao BOT onde ele irá operar. Entre com o  **endereço da exchange** ou da **plataforma de testes**  
-`"domain":"https://www.bitmex.com",` <-Endereço da Exchange
-`"domain":"https://testnet.bitmex.com",` <-Plataforma de testes  
+**Domain** informará ao BOT onde ele irá operar. Entre com o  **endereço da exchange** ou da **plataforma de testes**.  
+`"domain":"https://www.bitmex.com",` <-Endereço da Exchange.
+`"domain":"https://testnet.bitmex.com",` <-Plataforma de testes.  
 
 ### "key":"",
 ### "secret":"",
 **Key** e **Secret** são como **Usuário** e **Senha**. São eles que irão permitir que o BOT opere sua conta. Acesse [aqui](aqui) para saber como gerar a sua API. As APIs da **Exchange** e da **Plataforma de Testes** são diferentes, NÃO bastando apenas alterar o _Domain_.  
-`"key":"gg9B8tt-Zcol6CSjp9Pk66yX",` <-Key, é como se fosse um nome de usuário
-`"secret":"3FXema8007f105F3A4f3azTlPJVZn_Yr7_COMl3s4O1B4h-ps",` <-Secret, é como se fosse uma senha  
+`"key":"gg9B8tt-Zcol6CSjp9Pk66yX",` <-Key, é como se fosse um nome de usuário.
+`"secret":"3FXema8007f105F3A4f3azTlPJVZn_Yr7_COMl3s4O1B4h-ps",` <-Secret, é como se fosse uma senha.  
 
 
 ### "webserverKey":"",
 ### "webserverSecret":"",
 **Key** e **Secret** são como **Usuário** e **Senha**. São eles que irão permitir que o BOT publique os resultados em um servidor Web. É NECESSÁRIO criar uma segunda API para utilizar esse recurso. Acesse [aqui](aqui) para saber como configurar um servidor Web e acompanhar o desempenho do seu BOT de qualquer lugar!  
 `"webserverKey":"jp9Pk66yXgg9B8tt-Zcol6CS",`
-`"webserverSecret":"azTlPJVZn_Yr7_COMl3s4O1B4h-ps3FXema8007f105F3A4f3",`
+
+`"webserverSecret":"azTlPJVZn_Yr7_COMl3s4O1B4h-ps3FXema8007f105F3A4f3",`  
 
 
 ### "usedb":"",
