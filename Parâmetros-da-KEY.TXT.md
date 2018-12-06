@@ -31,12 +31,13 @@ Melhorias são bem vindas. Doações também!
 
 
 ### "domain":"",
-**Domain** informará ao BOT onde ele irá operar. Entre com o  **endereço da exchange** ou da **plataforma de testes**
+**Domain** informará ao BOT onde ele irá operar. Entre com o  **endereço da exchange** ou da **plataforma de testes**  
+
 `"domain":"https://www.bitmex.com",` <-Endereço da Exchange
 `"domain":"https://testnet.bitmex.com",` <-Plataforma de testes
- 
- 
- 
+  
+  
+  
 ### "key":"",
 ### "secret":"",
 **Key** e **Secret** são como **Usuário** e **Senha**. São eles que irão permitir que o BOT opere sua conta. Acesse [aqui](aqui) para saber como gerar a sua API. As APIs da **Exchange** e da **Plataforma de Testes** são diferentes, NÃO bastando apenas alterar o _Domain_.
