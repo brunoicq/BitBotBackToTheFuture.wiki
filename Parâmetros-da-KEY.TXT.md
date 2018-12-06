@@ -86,11 +86,17 @@ Se você quer entender porque a abreviação do Bitcoin em alguns lugares é **B
 
 "tendencyBook":"enable",
 
-### "long":"enable",
-Ativa contratos de Compra (Buy/Long). Caso não queira que o BOT opere compras, altere para _Disabled_.
+### "long":"",  
+**Long** permite ativar ou desativar os contratos de Compra (Buy/Long).  
+`"long":"enable",` <- O BOT irá operar contratos de Compra (Buy/Long).  
+`"long":"disable",` <- O BOT não irá operar contratos de Compra (Buy/Long).  
 
-### "short":"enable",
-Ativa contratos de Venda (Sell/Short). Caso não queira que o BOT opere vendas, altere para _Disabled_.
+
+### "short":"enable",  
+**Short** permite ativar ou desativar os contratos de Venda (Sell/Short).  
+`"short":"enable",` <- O BOT irá operar contratos de Venda (Sell/Short).  
+`"short":"disable",` <- O BOT não irá operar contratos de Venda (Sell/Short).  
+
 
 ### "roe":"automatic",
 ROE - Return on Equity ou traduzindo, Retorno sobre o capital.
