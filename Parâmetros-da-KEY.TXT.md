@@ -4,64 +4,38 @@ Essa página foi desenvolvida através da metodologia XGH (eXtreme Go Horse).
 Melhorias são bem vindas. Doações também!
 
 **BTC**
-
-`13RzFBRxSKZ2FxBAwPyKPYEsuaxtBcsyp6`
- 
- 
-
+`13RzFBRxSKZ2FxBAwPyKPYEsuaxtBcsyp6`  
 **NANO**
-
-`xrb_3kpa9hfr31e1h1yi973g9pr38chf8uc3aporo8u9d975qgi4w9pzxz5jmtcw`
- 
- 
-
+`xrb_3kpa9hfr31e1h1yi973g9pr38chf8uc3aporo8u9d975qgi4w9pzxz5jmtcw`  
 **NBR**
-
-`N946KZcHkZgRUADKu6cnnN2ArWCg37aCtMJgR38TK5aj1wPB435aNWraAfTKmLjfyZ8bNX17GJDh8Cw23rBCNCczGU12D4E`
- 
- 
-
+`N946KZcHkZgRUADKu6cnnN2ArWCg37aCtMJgR38TK5aj1wPB435aNWraAfTKmLjfyZ8bNX17GJDh8Cw23rBCNCczGU12D4E`  
 **XMR**
-
-`47AV5DWxDt1CDYxnBYecAoYppq3Uf2r5QT6HC6kx2V98Up6C1Kd28F5cN3nSjBzotGLGhv9goDscMV3Niq5nTHUXRDBdBEY`
- 
- 
-
-
+`47AV5DWxDt1CDYxnBYecAoYppq3Uf2r5QT6HC6kx2V98Up6C1Kd28F5cN3nSjBzotGLGhv9goDscMV3Niq5nTHUXRDBdBEY`  
 
 
 ### "domain":"",
 **Domain** informará ao BOT onde ele irá operar. Entre com o  **endereço da exchange** ou da **plataforma de testes**  
-
 `"domain":"https://www.bitmex.com",` <-Endereço da Exchange
-`"domain":"https://testnet.bitmex.com",` <-Plataforma de testes
-  
-  
-  
+`"domain":"https://testnet.bitmex.com",` <-Plataforma de testes  
+
 ### "key":"",
 ### "secret":"",
-**Key** e **Secret** são como **Usuário** e **Senha**. São eles que irão permitir que o BOT opere sua conta. Acesse [aqui](aqui) para saber como gerar a sua API. As APIs da **Exchange** e da **Plataforma de Testes** são diferentes, NÃO bastando apenas alterar o _Domain_.
-
+**Key** e **Secret** são como **Usuário** e **Senha**. São eles que irão permitir que o BOT opere sua conta. Acesse [aqui](aqui) para saber como gerar a sua API. As APIs da **Exchange** e da **Plataforma de Testes** são diferentes, NÃO bastando apenas alterar o _Domain_.  
 `"key":"gg9B8tt-Zcol6CSjp9Pk66yX",` <-Key, é como se fosse um nome de usuário
-
-`"secret":"3FXema8007f105F3A4f3azTlPJVZn_Yr7_COMl3s4O1B4h-ps",` <-Secret, é como se fosse uma senha
-
+`"secret":"3FXema8007f105F3A4f3azTlPJVZn_Yr7_COMl3s4O1B4h-ps",` <-Secret, é como se fosse uma senha  
 
 
 ### "webserverKey":"",
 ### "webserverSecret":"",
-**Key** e **Secret** são como **Usuário** e **Senha**. São eles que irão permitir que o BOT publique os resultados em um servidor Web. É NECESSÁRIO criar uma segunda API para utilizar esse recurso. Acesse [aqui](aqui) para saber como configurar um servidor Web e acompanhar o desempenho do seu BOT de qualquer lugar!
-
+**Key** e **Secret** são como **Usuário** e **Senha**. São eles que irão permitir que o BOT publique os resultados em um servidor Web. É NECESSÁRIO criar uma segunda API para utilizar esse recurso. Acesse [aqui](aqui) para saber como configurar um servidor Web e acompanhar o desempenho do seu BOT de qualquer lugar!  
 `"webserverKey":"jp9Pk66yXgg9B8tt-Zcol6CS",`
-
 `"webserverSecret":"azTlPJVZn_Yr7_COMl3s4O1B4h-ps3FXema8007f105F3A4f3",`
-
 
 
 ### "usedb":"",
 ### "dbcon":"",
 ### "dbquery":"",
-Em implantação
+Em implantação  
 
 
 ### "pair":"",
