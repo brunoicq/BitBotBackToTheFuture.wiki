@@ -82,7 +82,7 @@ Se você quer entender porque a abreviação do Bitcoin em alguns lugares é **B
 "stopgain":5,
 
 "operation":"scalper",
-
+Scalper, Normal, Manual
 
 "tendencyBook":"enable",
 
