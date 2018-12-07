@@ -124,7 +124,7 @@ Tempo de intervalo que o BOT terá para cancelar uma ordem.
 "carolatr": "enable",
 
 "atrvalue": 6,
-ATR - Average true range - Indicador de volatilidade
+ATR - Average true range - Indicador de volatilidade. O BOT só irá operar quando o ATR estiver abaixo do valor configurado. Por exemplo, se ATR=12 as operações só serão feitas quando o ATR estiver abaixo de 12.
 
 "indicatorsEntry":[
 
